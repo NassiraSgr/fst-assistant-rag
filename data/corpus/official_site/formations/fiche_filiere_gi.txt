@@ -1,0 +1,77 @@
+Présentation de la filière GI - Cycle d'ingénieur d'État Génie Informatique
+Faculté des Sciences et Techniques d'Errachidia (FSTE), Université Moulay Ismail (UMI)
+D'après la fiche de présentation de la promotion 2025-2026
+
+Objectifs de la formation
+La filière a pour vocation de former des ingénieurs polyvalents avec des compétences principales scientifiques et techniques, leur permettant de maîtriser les concepts et les technologies des grands domaines de l'informatique (modélisation et programmation, bases de données, systèmes et réseaux, conception et déploiement d'applications d'entreprise, sécurité, prise de décision, analyse de données, visualisation des données, etc.) jusqu'aux applications les plus avancées.
+
+Conditions d'admission
+- DEUST : Diplôme des Études Universitaires Scientifiques et Techniques
+- MP, SMI, MIP
+- 2 années Préparatoires en Ingénierie
+- 2 années Préparatoires au Cycle d'Ingénieur
+- Brevet de Technicien Spécialisé
+- DEUG : Diplôme des Études Universitaires Générales
+- DEUP : Diplôme des Études Universitaires Professionnelles
+- Diplôme Universitaire de Technologie
+- Diplôme des Études Préparatoires en Sciences de l'Ingénieur
+- Les Deux Années Préparatoires des Écoles d'Ingénieurs
+- Licence en Sciences et Techniques
+
+Contenu de la formation (modules par semestre)
+
+Semestre 1
+- M111 : Architecture des systèmes informatiques
+- M112 : Systèmes d'Information et Bases de Données
+- M113 : Technologies et protocoles des réseaux informatiques
+- M114 : Structure de données et programmation avancée en C
+- M115 : Statistique et Analyse des Données
+- M116 : Langues et Communication 1
+- M117 : Techniques et économie de l'entreprise
+
+Semestre 2
+- M121 : Analyse et Conception de Systèmes avec UML
+- M122 : Ingénierie des applications Web
+- M123 : Fondamentaux des Structures de Données en Python
+- M124 : Langues et Communication 2
+- M125 : Modélisation et Optimisation par la Recherche Opérationnelle
+- M126 : Programmation Orientée Objet en C++/JAVA
+- M127 : Gestion stratégique et opérationnelle de l'entreprise
+- Stage
+
+Semestre 3
+- M231 : Ingénierie Logicielle Avancée et Patrons de Conception
+- M232 : Apprentissage Statistique
+- M233 : Gestion de projet
+- M234 : Développement full Stack web avancé
+- M235 : Développement Java et IHM
+- M236 : Langues et Communication 3
+- M237 : Administration et Gestion des Systèmes sous Linux
+
+Semestre 4
+- M241 : Applications distribuées et Java EE
+- M242 : Intelligence artificielle
+- M243 : Technologies .Net
+- M244 : Bases de données avancées sous Oracle
+- M245 : Communication professionnelle 1
+- M246 : Interconnexion et Administration des réseaux
+- M247 : Culture entrepreneuriale et incitation à l'investissement
+- Stage
+
+Semestre 5
+- M351 : Ingénierie des Logiciels et Assurance Qualité
+- M352 : Big Data Technologies and Analytics
+- M353 : Ressources humaines et gestion financière des entreprises
+- M354 : Infrastructure Virtualisée et Technologies du Cloud
+- M355 : Cryptographie et Sécurité Informatique
+- M356 : Communication professionnelle 2
+- M357 : Développement Mobile Multiplateforme
+
+Semestre 6
+Projet de fin d'études (PFE)
+
+Stages et projet de fin d'études
+La maquette prévoit un stage au semestre 2 et un stage au semestre 4. Le semestre 6 est consacré au projet de fin d'études (PFE). La fiche ne précise pas la durée des stages.
+
+Coordonnateur de la filière
+Pr. Yousef FARHAOUI - E-mail : y.farhaoui@fste.umi.ac.ma

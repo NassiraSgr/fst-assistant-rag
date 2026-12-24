@@ -1,0 +1,83 @@
+Présentation de la filière ILIA - Cycle d'ingénieur d'État Ingénierie Logicielle et Intelligence Artificielle
+Faculté des Sciences et Techniques d'Errachidia (FSTE), Université Moulay Ismail (UMI)
+D'après la fiche de présentation de la promotion 2025-2026
+
+Objectifs de la formation
+- Former des ingénieurs de haut niveau avec un équilibre entre la théorie et la pratique.
+- Préparer des spécialistes en développement informatique, capables de créer des outils logiciels adaptés aux besoins nationaux.
+- Former des experts en intelligence artificielle et en analyse de données.
+
+Débouchés
+Développeur informatique, Consultant en ingénierie informatique, Développeur et Consultant IA, Data Scientist, Chef de projets informatiques, les postes de responsabilité informatique dans l'industrie, etc.
+
+Conditions d'accès à la filière
+- Les candidats ayant validé les deux années préparatoires au cycle ingénieur.
+- Les candidats ayant réussi le concours national commun d'admission aux établissements de formation d'ingénieurs.
+- Les candidats ayant un diplôme de type BAC+2 : DEUG (SMI, SMP, SMA), DEUST (MIP) ou autre diplôme équivalent.
+
+Contenu de la formation (modules par semestre)
+
+Semestre 1
+- Analyse et Conception Orientée Objet
+- Complexité Algorithmique
+- Systèmes et Réseaux
+- Analyse et Conception Relationnelles & BD
+- Analyse Numérique
+- Langues Etrangères 1
+- Gestion des Entreprises
+
+Semestre 2
+- Probabilités et Statistiques
+- Théorie de Langages
+- Recherche Opérationnelle
+- Marketing Digital
+- Structures de Données
+- Langues Etrangères 2
+- Culture Digitale
+- Stage
+
+Semestre 3
+- Développement Web Dynamique
+- Bases de Données Avancées
+- Programmation Orientée Objet
+- Administration des Systèmes et Réseaux
+- Entreprenariat et Innovation
+- Langues Etrangères 3
+- Culture and Art Skills
+
+Semestre 4
+- Intelligence Artificielle
+- Génie Logiciel
+- Blockchain et Web3
+- Gestion de Projets Informatiques
+- Sécurité Informatique
+- Langues Etrangères 4
+- Employment Skills
+- Stage
+
+Semestre 5 : option Génie logiciel
+- Virtualisation et Cloud Computing
+- Architecture JEE
+- Ingénierie Dirigée par les Modèles
+- Qualité du Logiciel
+- Développement Mobile et IoT
+
+Semestre 5 : option IA
+- Apprentissage Automatique
+- Science de Données et Big Data
+- Traitement d'Images et Vision par Ordinateur
+- Internet des Objets
+- IA et ses Applications
+
+Modules communs aux deux options du semestre 5
+- Langues Etrangères 5
+- Programmation Python pour l'Intelligence Artificielle
+
+Semestre 6
+Projet de fin d'études (PFE)
+
+Stages et projet de fin d'études
+La maquette prévoit un stage au semestre 2 et un stage au semestre 4. Le semestre 6 est consacré au projet de fin d'études (PFE). La fiche ne précise pas la durée des stages.
+
+Coordonnateur de la filière
+Pr. Mohamed OUALLA - E-mail : m.oualla@umi.ac.ma

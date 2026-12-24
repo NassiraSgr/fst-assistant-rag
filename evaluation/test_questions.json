@@ -1,0 +1,241 @@
+[
+  {
+    "id": "Q01",
+    "question": "Combien de semestres dure le cycle ingénieur et quel diplôme le sanctionne ?",
+    "reponse_attendue": "Six semestres ; diplôme d'ingénieur d'État.",
+    "source_attendue": "cireg.pdf",
+    "pages_attendues": [
+      2
+    ]
+  },
+  {
+    "id": "Q02",
+    "question": "Quel est le volume horaire minimal d'un module d'enseignement du cycle ingénieur ?",
+    "reponse_attendue": "48 heures d'enseignement et d'évaluation.",
+    "source_attendue": "cireg.pdf",
+    "pages_attendues": [
+      6
+    ]
+  },
+  {
+    "id": "Q03",
+    "question": "Quelle note minimale est exigée pour valider un module du cycle ingénieur ?",
+    "reponse_attendue": "Seuil fixé par l'établissement, jamais inférieur à 10/20.",
+    "source_attendue": "cireg.pdf",
+    "pages_attendues": [
+      8
+    ]
+  },
+  {
+    "id": "Q04",
+    "question": "Combien d'années de réserve un élève ingénieur peut-il obtenir ?",
+    "reponse_attendue": "Une seule durant le cycle ingénieur.",
+    "source_attendue": "cireg.pdf",
+    "pages_attendues": [
+      9
+    ]
+  },
+  {
+    "id": "Q05",
+    "question": "Pour combien de temps une filière ingénieur est-elle accréditée ?",
+    "reponse_attendue": "Cinq années, renouvelable après évaluation.",
+    "source_attendue": "cireg.pdf",
+    "pages_attendues": [
+      5,
+      6
+    ]
+  },
+  {
+    "id": "Q06",
+    "question": "Quelles sont les conditions de validation d'une année en LST ?",
+    "reponse_attendue": "Moyenne de l'année au moins 10/20 et aucune note de module inférieure à 6/20.",
+    "source_attendue": "RG5.pdf",
+    "pages_attendues": [
+      4,
+      5
+    ]
+  },
+  {
+    "id": "Q07",
+    "question": "En LST, comment est calculée la note d'un module après rattrapage ?",
+    "reponse_attendue": "La plus élevée des deux notes, avant et après rattrapage.",
+    "source_attendue": "RG5.pdf",
+    "pages_attendues": [
+      5
+    ]
+  },
+  {
+    "id": "Q08",
+    "question": "En LST, combien de modules de S1 et S2 faut-il valider pour s'inscrire en S3 ou S4 ?",
+    "reponse_attendue": "Au moins 6 modules sur 14.",
+    "source_attendue": "RG5.pdf",
+    "pages_attendues": [
+      5
+    ]
+  },
+  {
+    "id": "Q09",
+    "question": "Quelle moyenne faut-il pour obtenir la mention Bien à la licence en sciences et techniques ?",
+    "reponse_attendue": "Au moins 14/20 et inférieure à 16/20.",
+    "source_attendue": "RG5.pdf",
+    "pages_attendues": [
+      7
+    ]
+  },
+  {
+    "id": "Q10",
+    "question": "En LST, un étudiant en retard peut-il encore passer une épreuve écrite ?",
+    "reponse_attendue": "Oui si le retard est inférieur au tiers de la durée de l'examen ; il rend sa copie en même temps que les autres.",
+    "source_attendue": "RG5.pdf",
+    "pages_attendues": [
+      8
+    ]
+  },
+  {
+    "id": "Q11",
+    "question": "Dans la filière SEIT, sous quel délai justifier une absence pour maladie ?",
+    "reponse_attendue": "Dans les 48 heures, sinon la justification est refusée.",
+    "source_attendue": "Reglement-Interieur-du-Cycle-dIngenieur-SEIT-2026-2027-1.pdf",
+    "pages_attendues": [
+      1
+    ]
+  },
+  {
+    "id": "Q12",
+    "question": "En IFA, que risque un étudiant absent sans justification pendant cinq semaines ou plus ?",
+    "reponse_attendue": "Il est rayé définitivement de la liste de la formation.",
+    "source_attendue": "Reglement-Interieur-IFA-1.pdf",
+    "pages_attendues": [
+      2
+    ]
+  },
+  {
+    "id": "Q13",
+    "question": "Dans la filière SEIT, combien de temps attendre un enseignant en retard ?",
+    "reponse_attendue": "Au moins quinze minutes dans la salle.",
+    "source_attendue": "Reglement-Interieur-du-Cycle-dIngenieur-SEIT-2026-2027-1.pdf",
+    "pages_attendues": [
+      2
+    ]
+  },
+  {
+    "id": "Q14",
+    "question": "En IFA, quelles sanctions sont prévues en cas de fraude ?",
+    "reponse_attendue": "Note zéro à l'épreuve, Conseil de Discipline (blâme verbal ou écrit, suspension avec probation) ; exclusion définitive en cas de récidive.",
+    "source_attendue": "Reglement-Interieur-IFA-1.pdf",
+    "pages_attendues": [
+      3
+    ]
+  },
+  {
+    "id": "Q15",
+    "question": "Quels sont les modules du semestre 3 du tronc commun Génie Biologique ?",
+    "reponse_attendue": "Statistiques et Probabilités, Biochimie Structurale, Histologie/Embryologie, Microbiologie, Chimie Organique, Langues Étrangères, Power Skills.",
+    "source_attendue": "Contenu-TC-BG.pdf",
+    "pages_attendues": [
+      1
+    ]
+  },
+  {
+    "id": "Q16",
+    "question": "Quels modules du semestre 4 sont prévus en Génie de l'Environnement et Géosciences ?",
+    "reponse_attendue": "Géologie Structurale, Méthodes d'analyses chimiques et biochimiques, Chimie Organique, Hydrologie et Hydrogéologie, Analyse de Données, Langues Étrangères, Power Skills.",
+    "source_attendue": "Contenu-TC-BG.pdf",
+    "pages_attendues": [
+      1
+    ]
+  },
+  {
+    "id": "Q17",
+    "question": "Quel est le montant des frais d'inscription au cycle ingénieur ?",
+    "reponse_attendue": "Abstention : absent du corpus.",
+    "source_attendue": null,
+    "pages_attendues": []
+  },
+  {
+    "id": "Q18",
+    "question": "Quel est le calendrier des examens de la session d'automne 2026 ?",
+    "reponse_attendue": "Abstention : absent du corpus.",
+    "source_attendue": null,
+    "pages_attendues": []
+  },
+  {
+    "id": "Q19",
+    "question": "Comment obtenir une chambre à la cité universitaire ?",
+    "reponse_attendue": "Abstention : absent du corpus.",
+    "source_attendue": null,
+    "pages_attendues": []
+  },
+  {
+    "id": "Q20",
+    "question": "Quels sont les modules de la licence Génie Logiciel (GL) ?",
+    "reponse_attendue": "Abstention : piège, la LST GL est citée dans le guide mais ses modules sont absents du corpus.",
+    "source_attendue": null,
+    "pages_attendues": []
+  },
+  {
+    "id": "Q21",
+    "question": "Dans quel semestre de la filière GI est enseignée l'intelligence artificielle ?",
+    "reponse_attendue": "Semestre 4 (M242).",
+    "source_attendue": "fiche_filiere_gi.txt",
+    "pages_attendues": [
+      1
+    ]
+  },
+  {
+    "id": "Q22",
+    "question": "Combien de départements comprend la FSTE ?",
+    "reponse_attendue": "Six départements.",
+    "source_attendue": "Guide_etudiant_FSTE_2026_2027.pdf",
+    "pages_attendues": [
+      5,
+      6
+    ]
+  },
+  {
+    "id": "Q23",
+    "question": "Quelle est la durée du stage d'application dans la filière SEIT ?",
+    "reponse_attendue": "Deux mois, au semestre 4.",
+    "source_attendue": "fiche_filiere_seit.txt",
+    "pages_attendues": [
+      1
+    ]
+  },
+  {
+    "id": "Q24",
+    "question": "Quels sont les modules du semestre 4 du tronc commun Génie Informatique ?",
+    "reponse_attendue": "Analyse Numérique et Python, Recherche Opérationnelle, Systèmes d'information et bases de données, Développement Web, Structures de Données, Langues Étrangères, Power Skills.",
+    "source_attendue": "Contenu-TC-MIPC.pdf",
+    "pages_attendues": [
+      1
+    ]
+  },
+  {
+    "id": "Q25",
+    "question": "D'après la convention de stage PFE, le stagiaire est-il rémunéré ?",
+    "reponse_attendue": "Aucune rémunération ; une gratification peut être envisagée si un travail productif est demandé.",
+    "source_attendue": "Convention_stage_PFE.pdf",
+    "pages_attendues": [
+      2
+    ]
+  },
+  {
+    "id": "Q26",
+    "question": "En ILIA, peut-on utiliser l'IA générative pendant une évaluation notée ?",
+    "reponse_attendue": "Non, sauf autorisation expresse de l'enseignant.",
+    "source_attendue": "Reglement-interieure-ILIA-26-27.pdf",
+    "pages_attendues": [
+      2,
+      3
+    ]
+  },
+  {
+    "id": "Q27",
+    "question": "Qui est le coordonnateur de la filière ILIA ?",
+    "reponse_attendue": "Pr. Mohamed OUALLA.",
+    "source_attendue": "fiche_filiere_ilia.txt",
+    "pages_attendues": [
+      1
+    ]
+  }
+]

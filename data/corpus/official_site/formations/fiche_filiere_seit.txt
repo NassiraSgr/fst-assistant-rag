@@ -1,0 +1,91 @@
+Présentation de la filière SEIT - Cycle d'ingénieur d'État Systèmes Embarqués Intelligents et Télécommunications
+Faculté des Sciences et Techniques d'Errachidia (FSTE), Université Moulay Ismail (UMI)
+D'après la fiche de présentation de la filière
+
+Intitulé de la filière : Systèmes Embarqués Intelligents et Télécommunications (SEIT)
+Cycle : Ingénieur d'État
+Domiciliation : Département Sciences de l'Ingénieur
+
+Objectifs de la formation
+Le Cycle d'Ingénieur en Systèmes Embarqués Intelligents et Télécommunications (SEIT) a pour objectifs de :
+- Former des ingénieurs de haut niveau, spécialistes en systèmes embarqués intelligents, télécommunications avancées et circuits micro-ondes, capables non seulement de maîtriser les systèmes de communication d'aujourd'hui, mais également de concevoir et développer les systèmes de demain.
+- S'approfondir dans des thématiques de pointe en systèmes embarqués temps-réel, intelligence artificielle, capteurs et internet des objets, commandes avancées des systèmes et systèmes de communication sans fil.
+- Comprendre et maîtriser les outils de simulation et les méthodes de conception des circuits PCB en hyperfréquences ainsi que des systèmes embarqués innovants.
+- Assurer une formation méthodologique et adéquate aux métiers de la recherche et du développement.
+
+Conditions d'accès
+L'accès en première année du cycle d'ingénieur SEIT est ouvert, dans la limite des places disponibles, aux candidats :
+- ayant validé les deux années préparatoires du cycle ingénieur ;
+- ayant réussi le concours national commun d'admission dans les établissements de formation d'ingénieurs et établissements assimilés ;
+- titulaires des diplômes suivants : DEUST, DEUG, DUT, DEUP ou tout autre diplôme reconnu équivalent.
+Effectif prévu : 30 places.
+
+Contenu de la formation (modules par semestre)
+
+Semestre 1
+- Électronique analogique
+- Hyperfréquences I
+- Électronique de puissance
+- Électronique numérique
+- Informatique industrielle
+- Anglais et Français 1
+- Économie et management des entreprises industrielles
+
+Semestre 2
+- Automatique linéaire
+- Programmation embarquée (FPGA et Langage VHDL)
+- Instrumentation
+- Traitement numérique du signal
+- Méthodes mathématiques et outils de simulation
+- Anglais et Français 2
+- Intelligence artificielle pour la reconnaissance faciale
+- Stage d'initiation (un mois)
+
+Semestre 3
+- Architectures des systèmes embarqués
+- Électronique analogique avancée et CAO
+- Systèmes embarqués avancés et systèmes à microprocesseurs
+- Intelligence artificielle
+- Hyperfréquences II et CEM
+- Anglais et Français 3
+- Employment skills
+
+Semestre 4
+- Commandes avancées des systèmes
+- Capteurs intelligents et Internet des objets
+- Ingénierie des réseaux de communications mobiles
+- Nanomatériaux et Nanotechnologies
+- Gestion de la production industrielle
+- Anglais et Français 4
+- Culture digitale
+- Stage d'application (deux mois)
+
+Semestre 5
+- Systèmes embarqués temps-réel
+- Opto-électronique et communications optiques
+- Communications par satellite et applications
+- Antennes, radars et télédétection
+- Ingénierie et conception des circuits micro-ondes
+- Anglais et Français 5
+- Culture et Art skills
+
+Semestre 6
+Projet de Fin d'Études (PFE) en entreprise, équivalent de 7 modules, à effectuer durant un semestre.
+
+Stages et projet de fin d'études
+La maquette prévoit un stage d'initiation d'un mois au semestre 2 et un stage d'application de deux mois au semestre 4. Le semestre 6 est consacré au projet de fin d'études (PFE) en entreprise, équivalent de 7 modules, à effectuer durant un semestre.
+
+Débouchés
+À l'issue de la formation du cycle d'ingénieur SEIT, les futurs diplômés pourront occuper les postes suivants :
+- Ingénieur en Recherche et Développement
+- Ingénieur en systèmes embarqués
+- Ingénieur en systèmes de télécommunication
+- Ingénieur en radiofréquences
+- Ingénieur en automatisation industrielle
+- Spécialiste en commande numérique
+- Consultant expert
+- Chef de projet
+
+Coordonnateur de la filière
+Pr. Ali EL ALAMI - E-mail : a.elalami@umi.ac.ma
+Département Sciences de l'Ingénieur, Faculté des Sciences et Techniques - Errachidia

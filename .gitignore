@@ -1,0 +1,41 @@
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Environnements virtuels
+.venv/
+venv/
+env/
+
+# Secrets
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Caches et tests
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+.coverage
+htmlcov/
+
+# Fichiers de construction
+build/
+dist/
+*.egg-info/
+
+# Fichiers temporaires
+*.log
+.DS_Store
+Thumbs.db
+
+# Index RAG généré
+data/index/
+
+# Résultats d'évaluation générés
+evaluation/resultats.csv

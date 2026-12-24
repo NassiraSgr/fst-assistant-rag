@@ -1,0 +1,79 @@
+Présentation de la filière IFA - Cycle d'ingénieur Ingénierie de la Finance et de l'Actuariat
+Faculté des Sciences et Techniques d'Errachidia (FSTE), Université Moulay Ismail (UMI)
+D'après la fiche de présentation de la filière
+
+Objectifs de la formation
+Le programme de la filière Ingénierie de la Finance et de l'Actuariat (IFA) a pour objectif de s'adapter aux besoins du marché et aux changements de la réglementation en Finance et Assurance. Il s'agit d'une formation solide dans les domaines les plus demandés actuellement dans le secteur assuranciel et financier : Actuariat et Finance de marché.
+La formation IFA propose un savoir et un savoir-faire joignant les deux aspects fondamental et pratique, permettant aux bénéficiaires de se perfectionner et de se spécialiser dans des métiers d'avenir, à l'instar du métier d'actuaire. L'objectif est de former des ingénieurs capables d'innover et de proposer de nouvelles méthodes d'analyse afin de conduire jusqu'au bout des études pour modéliser mathématiquement les risques financiers et assuranciels.
+Le curseur sera placé essentiellement sur certains aspects pratiques des sciences de l'ingénieur adaptés aux profils disciplinaires de probabilités, statistiques, comptabilité, analyse financière, micro-économie, gestion budgétaire, ainsi qu'un niveau élevé en mathématiques appliquées et informatique.
+
+Compétences à acquérir
+La formation offre aux étudiants des connaissances et des compétences améliorant l'employabilité, telles que la détermination de problèmes et de stratégies de résolution analytiques, et des compétences en finance quantitative et assurance. L'Ingénierie en Finance et Actuariat (IFA) permet aux lauréats de maîtriser une panoplie de méthodes statistiques, numériques et informatiques, afin de faire face aux différents problèmes émanant des métiers de la finance, de l'assurance, de l'industrie ou des services, et principalement au niveau des banques et compagnies d'assurances.
+
+Débouchés
+Les lauréats de la filière peuvent exercer des métiers d'ingénierie aussi variés que :
+- Actuaire
+- Gestionnaire de Fonds
+- Financial and Actuarial Data Scientist
+- Traders
+- Ingénieurs Financiers
+- Gestionnaire de Portefeuille
+Les diplômés de la filière IFA peuvent aussi se diriger vers des carrières de responsables et d'analystes en ingénierie financière et actuarielle, notamment dans les compagnies d'assurance, les banques, les mutuelles et institutions de prévoyance, les caisses de retraite, les cabinets d'audit et de conseil, le ministère de l'Économie et des Finances, ainsi que vers des postes universitaires dans les mathématiques ou la statistique. Les perspectives de carrière sont extrêmement variées, ce qui constitue l'un des principaux attraits de la formation.
+
+Contenu de la formation (modules par semestre)
+
+Semestre 1
+- Analyse Numérique, Théorie de la Mesure et de l'Intégration
+- Probabilités
+- Mathématiques Financières et Actuarielles
+- Algorithmique et Programmation
+- Management des Organisations
+- Langues Étrangères (Français/Anglais)
+- Compétences Digitales et Informatiques
+
+Semestre 2
+- Recherche Opérationnelle et Optimisation
+- Techniques et Gestion Actuarielles
+- Science des Données et Outils Numériques
+- Statistique Inférentielle et Bayésienne
+- Techniques Comptables et Financières
+- Langues Étrangères (Français/Anglais)
+- Culture et Art Skills
+- Stage
+
+Semestre 3
+- Processus, Calculs Stochastiques et Simulation
+- Gestion Financière
+- Techniques d'Assurance Vie
+- Analyse des Données et Séries Chronologiques
+- Réglementation Comptable et Financière des Assurances et Banques
+- Langues Étrangères (Français/Anglais)
+- Intelligence Artificielle en Actuariat et Finance
+
+Semestre 4
+- Retraite et Prévoyance Sociale
+- Finance de Marché et Marchés Dérivés
+- Économétrie Appliquée à la Finance
+- Outils d'Aide à la Décision et Management de Risques
+- Analyse des Durées de Vie et Théorie de Décision
+- Langues Étrangères (Français/Anglais)
+- Entrepreneuriat et Management de Projet
+- Stage
+
+Semestre 5
+- Techniques d'Assurance non Vie et Réassurance
+- Gestion des Risques Financiers
+- Méthodes Numériques : EDPs et Méthode de Monte Carlo
+- Modèles Linéaires Généralisés et Analyse des Données Discrètes
+- Marchés Financiers et Gestion de Portefeuille
+- Langues Étrangères (Français/Anglais)
+- Employment Skills
+
+Semestre 6
+Projet de fin d'études (PFE)
+
+Stages et projet de fin d'études
+La maquette prévoit un stage au semestre 2 et un stage au semestre 4. Le semestre 6 est consacré au projet de fin d'études (PFE). La fiche ne précise pas la durée des stages.
+
+Coordonnateur de la filière
+Pr. Moulay Rchid SIDI AMMI

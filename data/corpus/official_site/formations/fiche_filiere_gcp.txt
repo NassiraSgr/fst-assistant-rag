@@ -1,0 +1,86 @@
+Présentation de la filière GCP - Cycle d'ingénieur Génie Chimique et Procédés
+Faculté des Sciences et Techniques d'Errachidia (FSTE), Université Moulay Ismail (UMI)
+D'après la fiche de présentation de la promotion 2025-2026
+
+Objectifs de la formation
+- Maîtriser l'ensemble des opérations unitaires de transformation de la matière première.
+- Assurer le fonctionnement optimal d'un procédé de transformation et conduire son développement du laboratoire à l'échelle industrielle.
+- Résoudre les problèmes industriels liés à la mise en œuvre, au dimensionnement, au contrôle et à l'optimisation des procédés industriels.
+- Optimiser, modéliser et simuler les procédés.
+- Développer de nouveaux procédés de synthèse, de séparation et de purification des produits chimiques (du laboratoire à l'échelle industrielle).
+- Concevoir la transformation industrielle des matières premières naturelles ou synthétiques en des produits élaborés par une succession d'opérations.
+- Diriger les unités ou des sites de production.
+- Communiquer, encadrer et animer une équipe.
+
+Débouchés
+Cadres supérieurs dans des secteurs industriels variés. Ils seront opérationnels en :
+- Industrie chimique et parachimique
+- Industries minières
+- Industrie pétrolière et pétrochimique
+- Ingénierie et industries d'équipement
+- Environnement : traitement de l'eau, de l'air, des déchets
+- Industrie agroalimentaire
+- Industries diverses : métallurgie, textile, caoutchouc, verre, papier, etc.
+
+Conditions d'accès
+- Candidats ayant réussi le concours national commun d'admission aux établissements de formation d'ingénieurs et établissements assimilés.
+- Titulaires des diplômes suivants : DEUG, DUT, DEUST, licence et autres diplômes reconnus équivalents, ayant réussi le DEUST, DEUG, DUT ou DEUP en trois ans maximum, immédiatement après le Baccalauréat, et obtenu le DEUST, DEUG, DUT ou DEUP avec au moins une mention Assez-Bien.
+- La sélection se fait par ordre de mérite selon les résultats obtenus (score).
+
+Contenu de la formation (modules par semestre)
+
+Semestre 1
+- M111 : Traitement des données
+- M112 : Communication interpersonnelle
+- M113 : Recherche opérationnelle
+- M114 : Éléments en génie des procédés
+- M115 : Chimie des électrolytes, des biomolécules et organométallique
+- M116 : Chimie Analytique I
+- M117 : Gestion de production
+
+Semestre 2
+- M121 : Comptabilité et fiscalité
+- M122 : Chimie analytique II
+- M123 : Transferts de chaleur et de masse
+- M124 : Probabilités et statistiques
+- M125 : Fluides en écoulement
+- M126 : Dessin industriel simple en génie des procédés
+- M127 : Communication professionnelle
+- Stage d'initiation avec rapport et soutenance (20 jours)
+
+Semestre 3
+- M231 : Thermodynamique des équilibres entre phases
+- M232 : Communication et Développement Personnel
+- M233 : Management de la qualité, de la sécurité et de l'environnement
+- M234 : Techniques analytiques de séparation et d'extraction
+- M235 : Droit d'entreprise et des affaires
+- M236 : Connaissances des matériaux
+- M237 : Réacteurs idéaux
+
+Semestre 4
+- M241 : Éléments de base de Modélisation et simulation en chimie
+- M242 : Gestion des projets
+- M243 : Thermodynamique statistique appliquée au génie des procédés
+- M244 : Chimie industrielle et conception de procédés
+- M245 : Endommagement et dégradation des matériaux
+- M246 : Anglais commercial
+- M247 : Machines thermiques et transfert énergétique
+- Stage d'application avec rapport et soutenance (2 mois)
+
+Semestre 5
+- M351 : Marketing, Management, organisation des entreprises et entrepreneuriat
+- M352 : Anglais et Français Techniques
+- M353 : Choix des matériaux et procédés
+- M354 : Mathématiques appliquées aux génies des procédés
+- M355 : Cristallisation et applications
+- M356 : Corrosion et traitement des surfaces
+- M357 : Réactions interfaciales en chimie industrielle
+
+Semestre 6
+Projet de Fin d'Études (PFE)
+
+Stages et projet de fin d'études
+La maquette prévoit un stage d'initiation de 20 jours au semestre 2, avec rapport et soutenance, et un stage d'application de 2 mois au semestre 4, avec rapport et soutenance. Le semestre 6 est consacré au projet de fin d'études (PFE).
+
+Coordonnateur de la filière
+Pr. El Houssine MABROUK - E-mail : e.mabrouk@umi.ac.ma
