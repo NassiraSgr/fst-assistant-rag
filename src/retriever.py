@@ -15,7 +15,7 @@ STOPWORDS = set(
     "y d l s n c".split()
 )
 
-# Filières du cycle ingénieur : sigle ou nom complet.
+#filieres du cycle ingenieur : sigle ou nom complet.
 FILIERES = {
     "ILIA": r"ilia|ingenierie logicielle",
     "IFA": r"ifa|ingenierie de la finance|actuariat",
@@ -29,9 +29,8 @@ def normalize(text: str) -> str:
     text = unicodedata.normalize("NFKD", text.lower())
     return "".join(c for c in text if not unicodedata.combining(c))
 
-
+# fonction pour identifierla filiere d'un doc specifique
 def filiere_of(chunk) -> str | None:
-    """Identifie la filière d'un document spécifique."""
     source = normalize(str(chunk.source)).replace("\\", "/")
     specific = (
         "fiche_filiere",
@@ -56,8 +55,7 @@ def filiere_of(chunk) -> str | None:
 
 def filieres_in(question: str) -> set[str]:
     text = normalize(question)
-
-    # Génie Informatique peut aussi désigner le tronc commun.
+    # genie Informatique peut aussi designer le tronc commun.
     if "tronc commun" in text:
         return set()
 
@@ -75,9 +73,8 @@ def tokenize(text: str) -> list[str]:
         if word not in STOPWORDS
     ]
 
-
+# detecter les questions portant sur les programmes et les modules
 def is_curriculum_question(question: str) -> bool:
-    """Détecte les questions portant sur les programmes et les modules."""
     text = normalize(question)
 
     keywords = (
@@ -132,8 +129,8 @@ class Retriever:
 
         wanted = filieres_in(question)
 
-        # Si une filière est mentionnée, exclure les documents
-        # propres aux autres filières.
+        # Si une filiere est mentionnee, exclure les docs
+        # propres des autres filieres.
         if wanted:
             allowed = [
                 i for i in allowed
@@ -145,7 +142,7 @@ class Retriever:
 
         curriculum = is_curriculum_question(question)
 
-        # Pour une question sur les modules, on récupère plus de passages
+        # Pour une question sur les modules, on recupere plus de passages
         # afin de couvrir plusieurs semestres.
         effective_k = min(
             len(allowed),
@@ -176,7 +173,7 @@ class Retriever:
 
         if hybrid:
             # Pour les questions de programme, enrichir la recherche
-            # BM25 avec le vocabulaire pédagogique.
+            # BM25 avec le vocabulaire pedagogique.
             bm25_query = question
 
             if curriculum:
@@ -205,8 +202,8 @@ class Retriever:
             for rank, i in enumerate(ranking[:50]):
                 fused[i] = fused.get(i, 0.0) + 1 / (60 + rank)
 
-        # Pour une question sur les modules, privilégier la fiche
-        # descriptive de la filière demandée.
+        # Pour une question sur les modules, privilegier la fiche
+        # descriptive de la filiere demandee.
         if curriculum and wanted:
             for i in allowed:
                 source = normalize(str(chunks[i].source))

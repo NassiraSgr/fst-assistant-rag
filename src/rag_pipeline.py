@@ -10,17 +10,16 @@ CITATION = re.compile(r"[\[【]\s*(\d+(?:\s*[,;]\s*\d+)*)[^\]】]*[\]】]")
 @dataclass
 class Answer:
     text: str
-    passages: list = field(default_factory=list)   # tous les passages retrouvés
-    cited: list = field(default_factory=list)      # numéros réellement cités
+    passages: list = field(default_factory=list)# tous les passages retrouves
+    cited: list = field(default_factory=list) #numeros reellement cites
     note: str = ""
 
     @property
     def found(self) -> bool:
         return self.text != NOT_FOUND
 
-
+#uniformisation des citations et la suppresssion des numeros qui correspondent a rien
 def check_citations(text: str, n_passages: int) -> tuple[str, list[int]]:
-    """Uniformise les citations et supprime les numéros qui ne correspondent à rien."""
     cited = set()
 
     def replace(match):
@@ -31,9 +30,8 @@ def check_citations(text: str, n_passages: int) -> tuple[str, list[int]]:
 
     return CITATION.sub(replace, text), sorted(cited)
 
-
+#fonction qui montre la reference construite a partir des metadonnes et jamis ecrites ou bien inventes par llm
 def reference(chunk) -> str:
-    """Référence construite à partir des métadonnées, jamais écrite par le LLM."""
     pages = f"p. {chunk.page_start}"
     if chunk.page_end != chunk.page_start:
         pages += f"-{chunk.page_end}"

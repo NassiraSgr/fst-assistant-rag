@@ -145,7 +145,7 @@ Ajouter ensuite votre clé API :
 GROQ_API_KEY=votre_cle_api
 ```
 
-Ne jamais publier le fichier `.env`.
+
 
 ### 5. Préparer l'index documentaire
 

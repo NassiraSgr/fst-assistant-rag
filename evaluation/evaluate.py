@@ -50,14 +50,63 @@ def main():
                   f"| {recall(retriever, questions, k):.0%}")
         return
 
+    
     if args.retrieval_only:
+
+        evaluation_results = []
+
         for q in questions:
             results = retriever.search(q["question"])
-            status = ("OK " if is_hit(q, results) else "RATÉ") if q["source_attendue"] else "HORS"
-            best = max(r.similarity for r in results)
-            print(f"{q['id']} {status:4} meilleur score {best:.3f}  {q['question']}")
+
+            best = max(
+                (r.similarity for r in results),
+                default=0.0
+            )
+
+            hit = is_hit(q, results) if q["source_attendue"] else False
+
+            status = (
+                "OK" if hit else "RATÉ"
+            ) if q["source_attendue"] else "HORS"
+
+            evaluation_results.append({
+                "id": q["id"],
+                "status": status,
+                "best": best,
+                "answerable": bool(q["source_attendue"]),
+                "hit": hit,
+            })
+
+            print(
+                f"{q['id']} {status:4} "
+                f"meilleur score {best:.3f}  {q['question']}"
+            )
+
         print(f"\nRappel@{TOP_K} : {recall(retriever, questions, TOP_K):.0%}")
-        print("Comparez les scores des questions HORS aux autres pour régler MIN_SCORE.")
+
+        print("\n--- Simulation des seuils MIN_SCORE ---")
+
+        for threshold in (0.75, 0.85, 0.868, 0.87, 0.89):
+
+            false_rejections = 0#le chatbot refuse une question alors que son info existe dans le corpus
+            false_acceptances = 0#le chatbot accepte une question dont l'info n'existe pas dans le corpus
+
+            for item in evaluation_results:
+
+                accepted = item["best"] >= threshold
+
+                if item["answerable"] and not accepted:
+                    false_rejections += 1
+
+                if not item["answerable"] and accepted:
+                    false_acceptances += 1
+
+            print(
+                f"Seuil {threshold:.3f} | "
+                f"faux rejets : {false_rejections} | "
+                f"fausses acceptations : {false_acceptances}"
+            )
+
         return
 
     from src.generator import GroqLLM

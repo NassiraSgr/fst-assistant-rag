@@ -62,7 +62,7 @@ class GroqLLM:
 
         if not key:
             raise RuntimeError(
-                "GROQ_API_KEY manquante : copiez .env.example en .env."
+                "GROQ API  manquante"
             )
 
         self.client = Groq(

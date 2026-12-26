@@ -16,12 +16,12 @@ class VectorStore:
 
     @classmethod
     def build(cls, chunks: list[Chunk], vectors: np.ndarray) -> "VectorStore":
-        index = faiss.IndexFlatIP(vectors.shape[1])   # recherche exacte, petit corpus
+        index = faiss.IndexFlatIP(vectors.shape[1]) # recherche exacte, petit corpus
         index.add(vectors)
         return cls(index, chunks)
 
     def save(self, directory: Path = INDEX_DIR):
-        # On remplace l'index à chaque fois : aucun doublon après réindexation.
+        # On remplace l'index a chaque fois : aucun doublon apres reindexation.
         directory.mkdir(parents=True, exist_ok=True)
         (directory / "index.faiss").write_bytes(faiss.serialize_index(self.index).tobytes())
         data = {"model": EMBEDDING_MODEL, "chunks": [asdict(c) for c in self.chunks]}

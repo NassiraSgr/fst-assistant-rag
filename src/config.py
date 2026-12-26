@@ -1,4 +1,3 @@
-"""Paramètres du projet (un seul endroit à modifier)."""
 import os
 from pathlib import Path
 
@@ -10,10 +9,10 @@ load_dotenv(ROOT / ".env")
 CORPUS_DIR = ROOT / "data" / "corpus"
 INDEX_DIR = ROOT / "data" / "index"
 
-# Modèle multilingue (français, arabe...), 384 dimensions, jusqu'à 512 tokens.
+
 EMBEDDING_MODEL = os.getenv("EMBEDDING_MODEL", "intfloat/multilingual-e5-small")
-CHUNK_SIZE = 900      # caractères : un article ou une norme tient souvent en entier
-CHUNK_OVERLAP = 150   # évite de perdre une règle coupée entre deux passages
+CHUNK_SIZE = 900      
+CHUNK_OVERLAP = 150   
 
 TOP_K = 5
 # Sous ce score cosinus, on s'abstient sans appeler le LLM.
@@ -22,10 +21,10 @@ MIN_SCORE = float(os.getenv("MIN_SCORE", "0.75"))
 
 GROQ_MODEL = os.getenv("GROQ_MODEL", "openai/gpt-oss-20b")
 
-NOT_FOUND = "Information non trouvée dans les documents."
+NOT_FOUND = "Information non trouvée dans les documents." #au cas que notre systeme ne trouve aucune info a propos de question pose, il va retourne ce message
 
-# Titres lisibles : ils sont ajoutés à chaque passage, ce qui permet de
-# distinguer des documents presque identiques (règlements et fiches des filières).
+#titres lisibles sont ajoutes a chaque passage, ce qui permet de
+# distinguer des documents presque identiques (reglements et fiches des filieres).
 # Un nouveau fichier sans titre ici garde son nom de fichier.
 DOCUMENT_TITLES = {
     "cireg.pdf": "Cahier des normes pédagogiques nationales du Cycle Ingénieur (CNPN 2014)",

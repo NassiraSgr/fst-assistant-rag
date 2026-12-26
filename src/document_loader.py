@@ -4,6 +4,7 @@ from collections import Counter
 from dataclasses import dataclass
 from pathlib import Path
 
+import pdfplumber
 import pymupdf
 
 from .config import DOCUMENT_TITLES
@@ -12,10 +13,10 @@ from .config import DOCUMENT_TITLES
 @dataclass
 class Page:
     source: str          # nom du fichier
-    title: str           # titre lisible du document
-    page: int            # numéro de page (commence à 1)
+    title: str           # titre lisible du document retourne de config.py (DOCUMENT_TITLES)
+    page: int            # numero de page (commence par1)
     text: str
-    section: str = ""    # renseigne pour tableaux
+    section: str = ""    # renseigné pour les blocs déjà structurés (tableaux)
 
 
 PAGE_NUMBER = re.compile(r"^(page\s+)?\d+(\s*(/|sur)\s*\d+)?$", re.IGNORECASE)
@@ -26,51 +27,55 @@ def clean_text(text: str) -> str:
     text = unicodedata.normalize("NFKC", text)
     lines = []
     for line in text.splitlines():
-        line = re.sub(r"[\ue000-\uf8ff]", "", line)      # puces issues de polices spéciales
+        line = re.sub(r"[\ue000-\uf8ff]", "", line) # puces issues de polices speciales
         line = re.sub(r"\s+", " ", line).strip()
         if not line or PAGE_NUMBER.match(line) or re.search(r"\.{5,}\s*\d+$", line):
-            continue                                      # numéro de page ou sommaire
-        line = re.sub(r"\.{4,}", "...", line)             # champs à remplir des conventions
+            continue                                      # numero de page ou sommaire
+        line = re.sub(r"\.{4,}", "...", line) # champs à remplir des conventions
         lines.append(line)
     return "\n".join(lines)
 
 
-def table_blocks(page, source: str, title: str, number: int) -> list[Page]:
-    """Transforme un tableau « semestre x filière » en un bloc par couple.
+def cell_text(cell) -> str:
+    """Texte d'une cellule sur une seule ligne."""
+    return " ".join((cell or "").split())
 
-    Une extraction de texte ordinaire mélange les deux colonnes et place le mot
-    « Semestre » au milieu des modules : le LLM attribuerait mal les modules.
-    """
+
+def compact(text: str) -> str:
+    return "".join(text.split()).lower()
+
+
+def table_blocks(path: Path, title: str) -> list[Page]:
     blocks = []
-    for table in page.find_tables().tables:
-        rows = table.extract()
-        if not rows or "Tronc commun" not in " ".join((rows[0][0] or "").split()):
-            continue
-        programmes = [" ".join(p.split()) for p in rows[0][1:]]
-        # Le libellé « Semestre N » est centré verticalement dans une cellule fusionnée :
-        # il peut apparaître après les premiers modules. Chaque semestre se termine
-        # par la ligne « Power Skills », c'est elle qui délimite les blocs.
-        groups, group = [], []
-        for row in rows[1:]:
-            group.append(row)
-            if "Power Skills" in row[1:]:
-                groups.append(group)
-                group = []
-        if group:
-            groups.append(group)
-        for group in groups:
-            semester = next((r[0] for r in group if r[0]), "Semestre non précisé")
-            for column, programme in enumerate(programmes, start=1):
-                modules = [" ".join(r[column].split()) for r in group if r[column]]
-                section = f"Tronc commun {programme}, {semester}"
-                text = f"Modules du {section} (Licence en Sciences et Techniques) :\n"
-                text += "\n".join(f"- {m}" for m in modules)
-                blocks.append(Page(source, title, number, text, section))
+    with pdfplumber.open(path) as pdf:
+        for number, page in enumerate(pdf.pages, start=1):
+            for table in page.find_tables():
+                rows = [[cell_text(c) for c in row] for row in table.extract(x_tolerance=1)]
+                if not rows or compact(rows[0][0]) != "tronccommun":
+                    continue
+                # Chaque semestre se termine par la ligne « power skills ». Le libelle
+                # « semestre n », centre verticalement, peut etre sur n'importe quelle ligne.
+                groups, group = [], []
+                for row in rows[1:]:
+                    group.append(row)
+                    if any(compact(c) == "powerskills" for c in row[1:]):
+                        groups.append(group)
+                        group = []
+                labels = [" ".join(r[0] for r in g if r[0]) for g in groups]
+                expected = [f"Semestre {i}" for i in range(1, len(groups) + 1)]
+                if group or not groups or labels != expected:
+                    raise ValueError(f"{path.name} p.{number} : tableau mal lu (semestres : {labels})")
+                for semester, group in zip(labels, groups):
+                    for column, programme in enumerate(rows[0][1:], start=1):
+                        modules = [r[column] for r in group if r[column]]
+                        section = f"Tronc commun {programme}, {semester}"
+                        text = f"Modules du {section} (Licence en Sciences et Techniques) :\n"
+                        text += "\n".join(f"- {m}" for m in modules)
+                        blocks.append(Page(path.name, title, number, text, section))
     return blocks
 
-
+# retirer les entetes et les pieds de pages repetes
 def remove_repeated_lines(pages: list[Page]) -> list[Page]:
-    """Retire les en-têtes et pieds de page répétés (documents d'au moins 4 pages)."""
     if len(pages) < 4:
         return pages
     counts = Counter(line for page in pages for line in set(page.text.split("\n")))
@@ -83,13 +88,15 @@ def remove_repeated_lines(pages: list[Page]) -> list[Page]:
 
 def load_pdf(path: Path) -> list[Page]:
     title = DOCUMENT_TITLES.get(path.name, path.stem)
+    # Les tableaux des troncs communs sont traites a part, jamais comme du texte brut.
+    if path.name.startswith("Contenu-TC"):
+        blocks = table_blocks(path, title)
+        if not blocks:
+            raise ValueError(f"{path.name} : aucun tableau « Tronc commun » détecté")
+        return blocks
     pages = []
     with pymupdf.open(path) as pdf:
         for number, page in enumerate(pdf, start=1):
-            blocks = table_blocks(page, path.name, title, number)
-            if blocks:
-                pages.extend(blocks)
-                continue
             text = clean_text(page.get_text("text", sort=True))
             if len(text) < 30:
                 print(f"  ! {path.name} p.{number} : presque aucun texte (page scannée ?)")

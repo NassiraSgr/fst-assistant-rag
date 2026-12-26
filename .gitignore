@@ -39,3 +39,9 @@ data/index/
 
 # Résultats d'évaluation générés
 evaluation/resultats.csv
+resultats_extraction.txt
+# les fichiers des tests de chaque partie de notre projet
+test_embedding.py
+test_chunking.py
+test_document_loader.py
+test.py

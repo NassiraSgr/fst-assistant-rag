@@ -4,15 +4,14 @@ from dataclasses import dataclass
 from .config import CHUNK_OVERLAP, CHUNK_SIZE
 from .document_loader import Page
 
-# « Article 3 : Fraudes », « Article1: Assiduité »
 ARTICLE = re.compile(r"^Article\s*(\d+)\s*\.?\s*:?\s*(.*)$", re.IGNORECASE)
-# Titres du guide étudiant (« 5.4. Les stages ») et des fiches filières.
+#Titres qu'on retrouve generalement dans les fiches filieres et dans le guide etudiant
 GUIDE_HEADING = re.compile(r"^\d{1,2}\.(\d{1,2}\.?)?\s+[A-ZÀ-Ü].{3,80}$")
 FICHE_HEADING = re.compile(r"^(Objectifs de la formation|Compétences à acquérir|Débouchés|"
                            r"Conditions d'a(ccès|dmission).*|Contenu de la formation.*|"
                            r"Semestre \d.*|Modules communs.*|Stages et projet.*|"
                            r"Coordonnateur de la filière)$")
-# Normes du CNPN : « Validation d'année RG 8 »
+#reconnaissance des titres des normes du CNPN
 NORM = re.compile(r"^(.*?)\s*\b(CL|FL|MD|RG)\s?(\d{1,2})$")
 
 
@@ -26,7 +25,6 @@ class Chunk:
     text: str
 
     def embedding_text(self) -> str:
-        """Texte indexé : le contexte (document, section) + le contenu."""
         return f"{self.title}\n{self.section}\n{self.text}"
 
 
@@ -38,7 +36,7 @@ def detect_section(line: str, source: str) -> str | None:
     if match := ARTICLE.match(line):
         number, name = match.groups()
         name = name.strip(" :")
-        if len(name) > 70:      # c'est le début du texte, pas un titre
+        if len(name) > 70:# c'est le debut du texte, pas un titre
             name = ""
         return f"Article {number}" + (f" : {name}" if name else "")
     match = NORM.match(line)
@@ -47,16 +45,15 @@ def detect_section(line: str, source: str) -> str | None:
         return f"{match[2]} {match[3]} : {match[1]}".rstrip(" :")
     return None
 
-
+#regroupe le contenu des pages selon les sections du document
 def group_sections(pages: list[Page]):
-    """Regroupe les lignes par (document, section), même à cheval sur deux pages."""
     sections = []
     source, name = None, ""
     for page in pages:
         if page.source != source:
             source, name = page.source, "Préambule"
             sections.append((page, name, []))
-        if page.section:                      # bloc tableau : déjà complet
+        if page.section:     # bloc tableau : déjà complet
             sections.append((page, page.section, [(page.page, l) for l in page.text.split("\n")]))
             continue
         for line in page.text.split("\n"):
@@ -68,7 +65,6 @@ def group_sections(pages: list[Page]):
 
 
 def split_long_line(page: int, line: str, size: int):
-    """Coupe entre deux mots une ligne plus longue qu'un passage."""
     while len(line) > size:
         cut = line.rfind(" ", 0, size)
         cut = cut if cut > 0 else size
@@ -92,7 +88,7 @@ def split_documents(pages: list[Page], size: int = CHUNK_SIZE,
         for page, line in lines:
             if new_lines and length + len(line) > size:
                 flush()
-                # Chevauchement : on reprend les dernières lignes du passage précédent.
+                # overlap : on reprend les dernieres lignes du passage precedent.
                 kept, kept_length = [], 0
                 for item in reversed(current):
                     if kept_length + len(item[1]) > overlap:
